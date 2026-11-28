@@ -59,6 +59,37 @@ Total 52. Then 52 + (-33) = 19, the 19th letter, **S**.
 
 To put disk k on a peg: move all smaller disks onto the third peg, move disk k, then bring the smaller disks back on top. Each smaller-disk step is the same problem one size down. A full tower of n disks takes 2^n - 1 moves.
 
+## How to run the code
+
+`code/hanoi_check.py` recounts the moves for all seven towers and rebuilds the answer. It uses only the Python standard library, so there is nothing to install.
+
+**Requirements:** Python 3.8 or newer.
+
+```bash
+git clone https://github.com/YOSHITH-0312/Pattern-Match_10-week-online-puzzle-hunt-created-by-Google.git
+cd Pattern-Match_10-week-online-puzzle-hunt-created-by-Google
+python week-01/code/hanoi_check.py
+```
+
+On some systems the command is `python3` instead of `python`.
+
+**Expected output:**
+
+```
+Turtle      15 m  moves= 57  offset=  -34  letter=W
+Leaning     56 m  moves=111  offset= -110  letter=A
+Reunion    171 m  moves= 16  offset=    3  letter=S
+Terminal   216 m  moves= 98  offset=  -78  letter=T
+Shard      310 m  moves=171  offset= -166  letter=E
+Willis     442 m  moves= 62  offset=  -44  letter=R
+Canton     604 m  moves= 52  offset=  -33  letter=S
+Answer: WASTERS
+```
+
+**How it works:** each tower is stored as three pegs (left, middle, right), listed top to bottom, with word lengths as disk sizes. The script tries every legal move, breadth-first, until the full tower sits on the target peg, so the first solution it finds is the shortest. It then adds the offset and converts the number to a letter (A=1).
+
+To test another state, edit the `TOWERS` list at the bottom of the file.
+
 ## Wrong guesses
 
 PATTERN, RECURSION, RESTAMP, RUNTIME, CONVOLUTION, SECTION
@@ -68,3 +99,4 @@ PATTERN, RECURSION, RESTAMP, RUNTIME, CONVOLUTION, SECTION
 - Check that every intermediate number is a valid letter; it exposes mistakes early.
 - The final hint (the bar diagram) decided the ordering: real tower heights.
 - A short brute-force program is a good way to verify hand calculations.
+
