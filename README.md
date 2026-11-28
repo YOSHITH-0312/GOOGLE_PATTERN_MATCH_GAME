@@ -6,8 +6,7 @@ A weekly log of my attempts at the **Google Pattern Match Game**, a series of mu
 
 - **Name:** Yoshith
 - **Studying:** B.Tech (AI/ML specialization), Sreenidhi University
-- **GitHub:** `<your-username>`
-- **Contact:** `<your-email-or-LinkedIn>`
+- **Contact:** `https://www.linkedin.com/in/yoshith-boyina-06a011417/`
 
 ## About the game
 
