@@ -1,0 +1,157 @@
+digraph {
+  graph [bgcolor="#FFFFFF", rankdir=LR, splines=true, overlap=false];
+
+  node [
+        fontname="Google Sans,Helvetica,Arial,sans-serif", 
+        penwidth=2
+  ];
+
+NodeAA [label="(5)"];
+NodeAB [label="(6)"];
+NodeAC [label="(6)"];
+NodeAD [label="(?)"];
+NodeAE [label="(8)"];
+NodeAF [label="(6)"];
+NodeAG [label="(5)"];
+NodeAH [label="(14)*"];
+NodeAI [label="(4)"];
+NodeAJ [label="(6)"];
+NodeAK [label="(6)"];
+NodeAL [label="(5)"];
+NodeAM [label="(6)"];
+NodeAN [label="(11)"];
+NodeAO [label="(4)"];
+NodeAP [label="(8)*"];
+NodeAQ [label="(?)"];
+NodeAR [label="(6)*"];
+NodeAS [label="(6)"];
+NodeAT [label="(?)"];
+NodeAU [label="(11)"];
+NodeAV [label="(7)"];
+NodeAW [label="(6)"];
+NodeAX [label="(6)"];
+NodeAY [label="(4)"];
+NodeAZ [label="Google products"];
+NodeBA [label="(2 5)*"];
+NodeBB [label="(5)"];
+NodeBC [label="(?)*"];
+NodeBD [label="(4)"];
+NodeBE [label="(5)"];
+NodeBF [label="(5)"];
+NodeBG [label="(6)"];
+NodeBH [label="(6)"];
+NodeBI [label="(5)"];
+NodeBJ [label="(4)"];
+NodeBK [label="(6)"];
+NodeBL [label="(7)*"];
+NodeBM [label="(6)*"];
+NodeBN [label="(4)"];
+NodeBO [label="(5)"];
+NodeBP [label="(3)"];
+NodeBQ [label="(?)*"];
+NodeBR [label="(8)"];
+NodeBS [label="(5)"];
+NodeBT [label="(6)*"];
+NodeBU [label="(4)"];
+NodeBV [label="(6)"];
+NodeBW [label="(2)"];
+NodeBX [label="(5)"];
+NodeBY [label="(4)"];
+NodeBZ [label="(3)"];
+NodeCA [label="(5)"];
+NodeCB [label="(5)"];
+NodeCC [label="(5)"];
+NodeCD [label="(?)"];
+NodeCE [label="(4)"];
+NodeCF [label="(5)"];
+NodeCG [label="(8)"];
+NodeCH [label="(7)*"];
+NodeCI [label="(4)"];
+  
+  
+  
+  subgraph type_red {
+    edge [color="#D55E00", style=dashed, penwidth=2.0];
+    
+    NodeAZ -> NodeAS, NodeBG, NodeBN, NodeAM, NodeBE, NodeBW;
+    NodeAH -> NodeAM, NodeAC, NodeAK, NodeBS;
+    NodeBL -> NodeAV, NodeBE, NodeAB;
+    NodeCH -> NodeAO, NodeCI, NodeBD, NodeBC, NodeCB, NodeBY;
+    NodeAP -> NodeAE, NodeAV, NodeBR, NodeAJ, NodeBV, NodeAI;
+    NodeBT -> NodeBP, NodeAG, NodeBV, NodeAW, NodeAI;
+    NodeBA -> NodeAO, NodeCF, NodeAF, NodeAT, NodeBJ, NodeCG;
+    NodeBM -> NodeAY, NodeBX;
+    NodeCC -> NodeAW;
+  }
+  
+  subgraph type_green {
+    edge [color="#009E73", style=solid, penwidth=2.5];
+    
+    NodeAH -> NodeCD;
+    NodeBB -> NodeBL, NodeBH, NodeCD;
+    NodeBH -> NodeCD, NodeBR;
+    NodeCD -> NodeBR;
+    NodeBE -> NodeAX, NodeAD, NodeBI;
+    NodeBI -> NodeBR, NodeAJ, NodeBY;
+    NodeAB -> NodeBQ;
+    NodeBG -> NodeAE;
+    NodeAU -> NodeAV;
+    NodeBY -> NodeAR;
+    NodeAX -> NodeCH, NodeBM;
+    NodeAY -> NodeCC;
+  }
+  
+  subgraph type_orange {
+    edge [color="#E69F00", style=solid, penwidth=3];
+    
+    NodeAS -> NodeAA, NodeCA, NodeBB;
+    NodeAG, NodeBP, NodeCE -> NodeAA;
+    NodeBP -> NodeBD;
+    NodeBW -> NodeBY;
+    NodeCE -> NodeBF;
+    NodeCI -> NodeBH;
+    NodeCD -> NodeAA;
+    NodeBB -> NodeAQ;
+    NodeBK -> NodeAX, NodeAD;
+    NodeAG, NodeBX, NodeBZ -> NodeAD;
+    NodeBI -> NodeCF, NodeBT;
+    NodeBD -> NodeBQ;
+    NodeCA -> NodeCH;
+    NodeAI -> NodeBY;
+    NodeCB -> NodeBN, NodeBO;
+    NodeBO -> NodeBN;
+    NodeAD -> NodeBU;
+    NodeAF -> NodeAX;
+    NodeAY -> NodeBQ;
+    NodeCC -> NodeBC;
+    NodeAA, NodeBN, NodeBO -> NodeAL;
+    NodeAL -> NodeBC;
+  }
+  
+  subgraph type_blue {
+    edge [color="#0072B2", style=dashed, penwidth=1.5];
+    
+    NodeAU, NodeAT -> NodeAN;
+    NodeBJ -> NodeBO;
+    NodeCG, NodeAR -> NodeBU;
+    NodeAF, NodeBF -> NodeAQ;
+    NodeBI -> NodeBM;
+    NodeBX -> NodeCB;
+  }
+  
+  subgraph type_sky_blue {
+    edge [color="#56B4E9", style=dotted, penwidth=5.0];
+    
+    NodeAG -> NodeBW;
+    NodeBP -> NodeCE;
+    NodeAC -> NodeBD;
+    NodeBS -> NodeAR;
+    NodeAK -> NodeCI;
+    NodeAX -> NodeAG;
+    NodeBI, NodeBY -> NodeBZ;
+  }
+
+  NodeBC, NodeBQ, NodeCD, NodeAQ, NodeAT, NodeAD [color="green3", style="filled"];
+}
+
+
