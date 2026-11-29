@@ -27,19 +27,25 @@ Each write-up states what the puzzle asked, how it was solved, and what I learne
 ```
 .
 ├── README.md       <- this overview
-└── week-01/
-    ├── README.md   <- puzzle, method, answer
-    ├── puzzle/     <- original PDF and screenshots
-    └── code/       <- scripts used to check the work
+├── week-01/
+│   ├── README.md   <- puzzle, method, answer
+│   ├── puzzle/     <- original PDF and screenshots
+│   └── code/       <- scripts used to check the work
+└── week-02/
+    ├── README.md
+    ├── puzzle/
+    ├── data/       <- decoded graph and node words
+    └── code/
 ```
 
-New weeks (`week-02/`, `week-03/`, ...) follow the same layout.
+Each later week follows the same layout.
 
 ## Progress
 
 | Week | Puzzle | Status | Answer |
 |------|--------|--------|--------|
 | [1](week-01/README.md) | Image Recognition (Towers of Hanoi + word ladders) | Solved | WASTERS |
+| [2](week-02/README.md) | Knowledge Graph (word relationships) | Solved | LORD |
 
 ## Write-up template for each week
 
@@ -53,3 +59,4 @@ New weeks (`week-02/`, `week-03/`, ...) follow the same layout.
 ## Note
 
 This is a personal learning log. The puzzles belong to their creators.
+
