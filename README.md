@@ -36,11 +36,16 @@ Each write-up states what the puzzle asked, how it was solved, and what I learne
 │   ├── puzzle/
 │   ├── data/       <- decoded graph and node words
 │   └── code/
-└── week-03/
+├── week-03/
+│   ├── README.md
+│   ├── puzzle/
+│   ├── data/       <- clue decoding table
+│   └── code/       <- graph data and crossword solver
+└── week-04/
     ├── README.md
     ├── puzzle/
-    ├── data/       <- clue decoding table
-    └── code/       <- graph data and crossword solver
+    ├── data/       <- the eight positions
+    └── code/       <- chess+Go engine and solver
 ```
 
 Each later week follows the same layout.
@@ -52,6 +57,7 @@ Each later week follows the same layout.
 | [1](week-01/README.md) | Image Recognition (Towers of Hanoi + word ladders) | Solved | WASTERS |
 | [2](week-02/README.md) | Knowledge Graph (word relationships) | Solved | LORD |
 | [3](week-03/README.md) | Mixture of Experts (celebrity ship names) | Answer found | PITT |
+| [4](week-04/README.md) | Playing Games (chess plus Go rules) | Answer found | MCQUEEN |
 
 ## Write-up template for each week
 
@@ -65,4 +71,3 @@ Each later week follows the same layout.
 ## Note
 
 This is a personal learning log. The puzzles belong to their creators.
-
